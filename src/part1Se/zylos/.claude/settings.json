@@ -1,0 +1,251 @@
+{
+  "model": "opus[1m]",
+  "autoMemoryEnabled": false,
+  "autoDreamEnabled": false,
+  "statusLine": {
+    "type": "command",
+    "command": "node ~/zylos/.claude/skills/activity-monitor/scripts/context-monitor.js"
+  },
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"/Users/suzhe/zylos/.zylos/instructions/assembler.mjs\" --marker \"/Users/suzhe/zylos/.zylos/instructions/meta.json\" --system \"/Users/suzhe/zylos/.zylos/instructions/claude-system.md\" --user \"/Users/suzhe/zylos/ZYLOS.md\" --output \"/Users/suzhe/zylos/CLAUDE.md\"",
+            "timeout": 20000
+          },
+          {
+            "type": "command",
+            "command": "node /Users/suzhe/zylos/.claude/skills/activity-monitor/scripts/session-start-orchestrator.js --shard identity",
+            "timeout": 20000
+          },
+          {
+            "type": "command",
+            "command": "node /Users/suzhe/zylos/.claude/skills/activity-monitor/scripts/session-start-orchestrator.js --shard custom",
+            "timeout": 20000
+          },
+          {
+            "type": "command",
+            "command": "node /Users/suzhe/zylos/.claude/skills/activity-monitor/scripts/session-start-orchestrator.js --shard references",
+            "timeout": 20000
+          },
+          {
+            "type": "command",
+            "command": "node /Users/suzhe/zylos/.claude/skills/activity-monitor/scripts/session-start-orchestrator.js --shard state",
+            "timeout": 20000
+          },
+          {
+            "type": "command",
+            "command": "node /Users/suzhe/zylos/.claude/skills/activity-monitor/scripts/session-start-orchestrator.js --shard c4-checkpoint",
+            "timeout": 20000
+          },
+          {
+            "type": "command",
+            "command": "node /Users/suzhe/zylos/.claude/skills/activity-monitor/scripts/session-start-orchestrator.js --shard c4-conversations",
+            "timeout": 20000
+          },
+          {
+            "type": "command",
+            "command": "node /Users/suzhe/zylos/.claude/skills/activity-monitor/scripts/session-start-orchestrator.js --shard fg",
+            "timeout": 20000
+          },
+          {
+            "type": "command",
+            "command": "node /Users/suzhe/zylos/.claude/skills/activity-monitor/scripts/session-start-orchestrator.js --shard start-prompt",
+            "timeout": 20000
+          }
+        ],
+        "matcher": "startup"
+      },
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"/Users/suzhe/zylos/.zylos/instructions/assembler.mjs\" --marker \"/Users/suzhe/zylos/.zylos/instructions/meta.json\" --system \"/Users/suzhe/zylos/.zylos/instructions/claude-system.md\" --user \"/Users/suzhe/zylos/ZYLOS.md\" --output \"/Users/suzhe/zylos/CLAUDE.md\"",
+            "timeout": 20000
+          },
+          {
+            "type": "command",
+            "command": "node /Users/suzhe/zylos/.claude/skills/activity-monitor/scripts/session-start-orchestrator.js --shard identity",
+            "timeout": 20000
+          },
+          {
+            "type": "command",
+            "command": "node /Users/suzhe/zylos/.claude/skills/activity-monitor/scripts/session-start-orchestrator.js --shard custom",
+            "timeout": 20000
+          },
+          {
+            "type": "command",
+            "command": "node /Users/suzhe/zylos/.claude/skills/activity-monitor/scripts/session-start-orchestrator.js --shard references",
+            "timeout": 20000
+          },
+          {
+            "type": "command",
+            "command": "node /Users/suzhe/zylos/.claude/skills/activity-monitor/scripts/session-start-orchestrator.js --shard state",
+            "timeout": 20000
+          },
+          {
+            "type": "command",
+            "command": "node /Users/suzhe/zylos/.claude/skills/activity-monitor/scripts/session-start-orchestrator.js --shard c4-checkpoint",
+            "timeout": 20000
+          },
+          {
+            "type": "command",
+            "command": "node /Users/suzhe/zylos/.claude/skills/activity-monitor/scripts/session-start-orchestrator.js --shard c4-conversations",
+            "timeout": 20000
+          },
+          {
+            "type": "command",
+            "command": "node /Users/suzhe/zylos/.claude/skills/activity-monitor/scripts/session-start-orchestrator.js --shard fg",
+            "timeout": 20000
+          },
+          {
+            "type": "command",
+            "command": "node /Users/suzhe/zylos/.claude/skills/activity-monitor/scripts/session-start-orchestrator.js --shard start-prompt",
+            "timeout": 20000
+          }
+        ],
+        "matcher": "clear"
+      },
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node \"/Users/suzhe/zylos/.zylos/instructions/assembler.mjs\" --marker \"/Users/suzhe/zylos/.zylos/instructions/meta.json\" --system \"/Users/suzhe/zylos/.zylos/instructions/claude-system.md\" --user \"/Users/suzhe/zylos/ZYLOS.md\" --output \"/Users/suzhe/zylos/CLAUDE.md\"",
+            "timeout": 20000
+          },
+          {
+            "type": "command",
+            "command": "node /Users/suzhe/zylos/.claude/skills/activity-monitor/scripts/session-start-orchestrator.js --shard identity",
+            "timeout": 20000
+          },
+          {
+            "type": "command",
+            "command": "node /Users/suzhe/zylos/.claude/skills/activity-monitor/scripts/session-start-orchestrator.js --shard custom",
+            "timeout": 20000
+          },
+          {
+            "type": "command",
+            "command": "node /Users/suzhe/zylos/.claude/skills/activity-monitor/scripts/session-start-orchestrator.js --shard references",
+            "timeout": 20000
+          },
+          {
+            "type": "command",
+            "command": "node /Users/suzhe/zylos/.claude/skills/activity-monitor/scripts/session-start-orchestrator.js --shard state",
+            "timeout": 20000
+          },
+          {
+            "type": "command",
+            "command": "node /Users/suzhe/zylos/.claude/skills/activity-monitor/scripts/session-start-orchestrator.js --shard c4-checkpoint",
+            "timeout": 20000
+          },
+          {
+            "type": "command",
+            "command": "node /Users/suzhe/zylos/.claude/skills/activity-monitor/scripts/session-start-orchestrator.js --shard c4-conversations",
+            "timeout": 20000
+          },
+          {
+            "type": "command",
+            "command": "node /Users/suzhe/zylos/.claude/skills/activity-monitor/scripts/session-start-orchestrator.js --shard fg",
+            "timeout": 20000
+          },
+          {
+            "type": "command",
+            "command": "node /Users/suzhe/zylos/.claude/skills/activity-monitor/scripts/session-start-orchestrator.js --shard start-prompt",
+            "timeout": 20000
+          }
+        ],
+        "matcher": "compact"
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node /Users/suzhe/zylos/.claude/skills/activity-monitor/scripts/hook-activity.js",
+            "async": true,
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "PreToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node /Users/suzhe/zylos/.claude/skills/activity-monitor/scripts/hook-activity.js",
+            "async": true,
+            "timeout": 5
+          }
+        ],
+        "matcher": ""
+      }
+    ],
+    "PermissionRequest": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node /Users/suzhe/zylos/.claude/skills/activity-monitor/scripts/hook-auth-prompt.js",
+            "async": true,
+            "timeout": 5000
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node /Users/suzhe/zylos/.claude/skills/activity-monitor/scripts/hook-activity.js",
+            "async": true,
+            "timeout": 5
+          }
+        ],
+        "matcher": ""
+      }
+    ],
+    "PostToolUseFailure": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node /Users/suzhe/zylos/.claude/skills/activity-monitor/scripts/hook-activity.js",
+            "async": true,
+            "timeout": 5
+          }
+        ],
+        "matcher": ""
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node /Users/suzhe/zylos/.claude/skills/activity-monitor/scripts/hook-activity.js",
+            "async": true,
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "Notification": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node /Users/suzhe/zylos/.claude/skills/activity-monitor/scripts/hook-activity.js",
+            "async": true,
+            "timeout": 5
+          }
+        ],
+        "matcher": "idle_prompt"
+      }
+    ]
+  }
+}

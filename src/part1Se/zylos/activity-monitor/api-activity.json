@@ -1,0 +1,31 @@
+{
+  "version": 3,
+  "pid": 1306,
+  "sessionId": "3cded983-e3af-4248-ac23-0ec77055dc7e",
+  "scope": "foreground",
+  "foreground_identity": {
+    "session_id": "3cded983-e3af-4248-ac23-0ec77055dc7e",
+    "source": "statusline",
+    "trusted": true,
+    "observed_at": 1786361979984
+  },
+  "event": "idle",
+  "tool": "Bash",
+  "active": false,
+  "active_tools": 0,
+  "in_prompt": false,
+  "updated_at": 1786362039960,
+  "oldest_active_tool": null,
+  "watchdog_candidate_tool": null,
+  "last_completed_tool": {
+    "event_id": "call_00_qs0An6UJQsDdAIUAeMMe7142",
+    "name": "Bash",
+    "status": "success",
+    "started_at": 1786361977795,
+    "ended_at": 1786361977889,
+    "summary": {
+      "type": "command-head",
+      "value": "printf"
+    }
+  }
+}

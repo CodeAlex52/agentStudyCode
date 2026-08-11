@@ -1,0 +1,22 @@
+# Zylos project-level Codex config.
+# Zylos applies overwrite, backfill, key-level, and exact-replacement settings; other settings are preserved.
+
+check_for_update_on_startup = false
+model_availability_nux = "gpt-5.4"
+model = "gpt-5.5"
+model_reasoning_effort = "medium"
+
+[features]
+multi_agent = true
+fast_mode = false
+hooks = true
+
+[notice]
+hide_full_access_warning = true
+hide_world_writable_warning = true
+hide_rate_limit_model_nudge = true
+hide_gpt5_1_migration_prompt = true
+"hide_gpt-5.1-codex-max_migration_prompt" = true
+
+[notice.model_migrations]
+"gpt-5.3-codex" = "gpt-5.4"

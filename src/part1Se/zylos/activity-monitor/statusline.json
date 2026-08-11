@@ -1,0 +1,48 @@
+{
+  "session_id": "3cded983-e3af-4248-ac23-0ec77055dc7e",
+  "transcript_path": "/Users/suzhe/.claude/projects/-Users-suzhe-zylos/3cded983-e3af-4248-ac23-0ec77055dc7e.jsonl",
+  "cwd": "/Users/suzhe/zylos",
+  "prompt_id": "ed9ee3e3-22d8-4f14-b525-1faf509fd7f7",
+  "effort": {
+    "level": "high"
+  },
+  "session_name": "Resume ongoing tasks from context",
+  "model": {
+    "id": "deepseek-v4-flash",
+    "display_name": "deepseek-v4-flash"
+  },
+  "workspace": {
+    "current_dir": "/Users/suzhe/zylos",
+    "project_dir": "/Users/suzhe/zylos",
+    "added_dirs": []
+  },
+  "version": "2.1.215",
+  "output_style": {
+    "name": "default"
+  },
+  "cost": {
+    "total_cost_usd": 1.1167829999999999,
+    "total_duration_ms": 199064842,
+    "total_api_duration_ms": 90672,
+    "total_lines_added": 0,
+    "total_lines_removed": 0
+  },
+  "context_window": {
+    "total_input_tokens": 41368,
+    "total_output_tokens": 97,
+    "context_window_size": 200000,
+    "current_usage": {
+      "input_tokens": 152,
+      "output_tokens": 97,
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 41216
+    },
+    "used_percentage": 21,
+    "remaining_percentage": 79
+  },
+  "exceeds_200k_tokens": false,
+  "fast_mode": false,
+  "thinking": {
+    "enabled": true
+  }
+}

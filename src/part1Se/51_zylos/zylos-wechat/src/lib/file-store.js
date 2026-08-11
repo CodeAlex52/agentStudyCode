@@ -1,3 +1,4 @@
+import { randomBytes } from 'node:crypto';
 import { chmod, mkdir, readFile, rename, rm, unlink, writeFile } from 'node:fs/promises';
 import { dirname } from 'node:path';
 
@@ -14,8 +15,14 @@ export async function readJsonFile(path, fallback = null) {
   }
 }
 
+// Unique suffix per write: pid+timestamp alone collides when two writers
+// land in the same millisecond, which turns into ENOENT chmod/rename races.
+function uniqueTmpSuffix() {
+  return randomBytes(4).toString('hex');
+}
+
 export async function writeJsonAtomic(path, value, opts = {}) {
-  const tmpPath = `${path}.${process.pid}.${Date.now()}.tmp`;
+  const tmpPath = `${path}.${process.pid}.${Date.now()}.${uniqueTmpSuffix()}.tmp`;
   const payload = `${JSON.stringify(value, null, 2)}\n`;
 
   await ensureDir(dirname(path));
@@ -37,7 +44,7 @@ export async function writeJsonAtomic(path, value, opts = {}) {
 }
 
 export async function writeTextAtomic(path, value, opts = {}) {
-  const tmpPath = `${path}.${process.pid}.${Date.now()}.tmp`;
+  const tmpPath = `${path}.${process.pid}.${Date.now()}.${uniqueTmpSuffix()}.tmp`;
 
   await ensureDir(dirname(path));
 

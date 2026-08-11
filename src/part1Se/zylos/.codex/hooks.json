@@ -1,0 +1,50 @@
+{
+  "hooks": {
+    "SessionStart": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node /Users/suzhe/zylos/.claude/skills/activity-monitor/scripts/session-start-orchestrator.js --shard identity",
+            "timeout": 25
+          },
+          {
+            "type": "command",
+            "command": "node /Users/suzhe/zylos/.claude/skills/activity-monitor/scripts/session-start-orchestrator.js --shard custom",
+            "timeout": 25
+          },
+          {
+            "type": "command",
+            "command": "node /Users/suzhe/zylos/.claude/skills/activity-monitor/scripts/session-start-orchestrator.js --shard references",
+            "timeout": 25
+          },
+          {
+            "type": "command",
+            "command": "node /Users/suzhe/zylos/.claude/skills/activity-monitor/scripts/session-start-orchestrator.js --shard state",
+            "timeout": 25
+          },
+          {
+            "type": "command",
+            "command": "node /Users/suzhe/zylos/.claude/skills/activity-monitor/scripts/session-start-orchestrator.js --shard c4-checkpoint",
+            "timeout": 25
+          },
+          {
+            "type": "command",
+            "command": "node /Users/suzhe/zylos/.claude/skills/activity-monitor/scripts/session-start-orchestrator.js --shard c4-conversations",
+            "timeout": 25
+          },
+          {
+            "type": "command",
+            "command": "node /Users/suzhe/zylos/.claude/skills/activity-monitor/scripts/session-start-orchestrator.js --shard fg",
+            "timeout": 25
+          },
+          {
+            "type": "command",
+            "command": "node /Users/suzhe/zylos/.claude/skills/activity-monitor/scripts/session-start-orchestrator.js --shard start-prompt",
+            "timeout": 25
+          }
+        ]
+      }
+    ]
+  }
+}

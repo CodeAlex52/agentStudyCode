@@ -78,6 +78,14 @@ function isDmAllowed(userId) {
   return runtimeConfig.dmAllowFrom.includes(userId);
 }
 
+// Fire-and-forget runtime health write. Never let a store hiccup (e.g. a
+// concurrent write race) take down the whole service via an unhandled rejection.
+function upsertHealth(normalizedId, patch) {
+  runtimeHealth.upsert(normalizedId, patch).catch((err) => {
+    logger.debug('runtime health update failed:', err.message);
+  });
+}
+
 function extractText(msg) {
   return extractTextBody(msg.item_list);
 }
@@ -100,7 +108,7 @@ async function syncAccountReplyability(normalizedId, rawAccountId) {
   const runtime = await runtimeHealth.load(normalizedId);
   if (!runtime) return;
   const contextState = latestContextState(normalizedId, rawAccountId);
-  await runtimeHealth.upsert(normalizedId, {
+  await upsertHealth(normalizedId, {
     accountId: rawAccountId,
     replyability: contextState.replyability,
     lastContextAt: contextState.lastContextAt,
@@ -125,7 +133,7 @@ async function handleMessages(msgs, accountId, normalizedId) {
       contextTokens.set(normalizedId, fromUserId, msg.context_token);
     }
 
-    await runtimeHealth.upsert(normalizedId, {
+    await upsertHealth(normalizedId, {
       accountId,
       loginHealth: 'healthy',
       lastPollAt: receivedAt,
@@ -152,6 +160,7 @@ async function handleMessages(msgs, accountId, normalizedId) {
       : {};
 
     const text = extractText(msg);
+    logger.info(`inbound from ${fromUserId}: ${(text || '(media)').slice(0, 100)}`);
     const endpoint = fromUserId ? `${normalizedId}|to:${fromUserId}` : normalizedId;
     const content = mediaItem || text
       ? formatInboundContent(msg, mediaResult)
@@ -202,7 +211,7 @@ async function main() {
   manager.on('error', (err, acctId, normalizedId) => {
     logger.error(`[${acctId}] error:`, err.message);
     if (normalizedId) {
-      void runtimeHealth.upsert(normalizedId, {
+      upsertHealth(normalizedId, {
         accountId: acctId,
         loginHealth: 'degraded',
         lastPollAt: new Date().toISOString(),
@@ -216,7 +225,7 @@ async function main() {
   manager.on('session-expired', (acctId, normalizedId) => {
     logger.warn(`[${acctId}] session expired - paused for 60 minutes`);
     if (normalizedId) {
-      void runtimeHealth.upsert(normalizedId, {
+      upsertHealth(normalizedId, {
         accountId: acctId,
         loginHealth: 'reauth_required',
         lastPollAt: new Date().toISOString(),
@@ -237,7 +246,7 @@ async function main() {
       });
     }
     void manager.store.loadCredentials(normalizedId).then((creds) => {
-      void runtimeHealth.upsert(normalizedId, {
+      upsertHealth(normalizedId, {
         accountId: acctId,
         userId: creds?.userId || null,
         savedAt: creds?.savedAt || null,
@@ -258,7 +267,7 @@ async function main() {
       typingManagers.delete(acctId);
     }
     if (normalizedId) {
-      void runtimeHealth.upsert(normalizedId, {
+      upsertHealth(normalizedId, {
         accountId: acctId,
         loginHealth: 'degraded',
         lastPollAt: new Date().toISOString(),

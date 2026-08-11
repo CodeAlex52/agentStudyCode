@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "foreground_source": "statusline",
+  "foreground_session_id": "3cded983-e3af-4248-ac23-0ec77055dc7e",
+  "sessions": {
+    "3cded983-e3af-4248-ac23-0ec77055dc7e": {
+      "pid": 1298,
+      "scope": "foreground",
+      "in_prompt": false,
+      "last_prompt_at": 1786361972585,
+      "last_event_at": 1786362039960,
+      "last_event": "idle",
+      "running_tools": [],
+      "last_completed_tool": {
+        "event_id": "call_00_qs0An6UJQsDdAIUAeMMe7142",
+        "name": "Bash",
+        "status": "success",
+        "started_at": 1786361977795,
+        "ended_at": 1786361977889,
+        "summary": {
+          "type": "command-head",
+          "value": "printf"
+        }
+      },
+      "watchdog_candidate": null
+    }
+  },
+  "pending_completions": [],
+  "pending_clear_hints": []
+}

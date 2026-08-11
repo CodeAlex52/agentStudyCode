@@ -1,0 +1,508 @@
+[2026-08-07 04:33:47] Heartbeat recovery attempt 1 (recovery_timeout), next backoff 60s
+[2026-08-07 04:33:47] State: OFFLINE (tmux session not found)
+[2026-08-07 04:44:25] Guardian: Session not found for 10s, attempting to start Claude Code...
+[2026-08-07 04:44:25] Guardian: Starting Claude Code...
+[2026-08-07 04:44:26] Process restarted, recovery backoff reset
+[2026-08-07 04:44:27] Process signal: agentRunning false→true, grace period 30s
+[2026-08-07 04:44:29] ProcSampler: PID changed 23354 → 24458, resetting
+[2026-08-07 04:44:33] State: IDLE (entering idle state)
+[2026-08-07 04:44:34] State: BUSY (last activity 0s ago)
+[2026-08-07 04:44:39] State: IDLE (entering idle state)
+[2026-08-07 04:52:28] Heartbeat recovery attempt 1 (recovery_timeout), next backoff 60s
+[2026-08-07 04:52:28] State: OFFLINE (tmux session not found)
+[2026-08-07 04:53:47] Guardian: Session not found for 20s, attempting to start Claude Code...
+[2026-08-07 04:53:47] Guardian: Starting Claude Code...
+[2026-08-07 04:53:48] Process restarted, recovery backoff reset
+[2026-08-07 04:53:49] Process signal: agentRunning false→true, grace period 30s
+[2026-08-07 04:53:49] ProcSampler: PID changed 24458 → 27850, resetting
+[2026-08-07 04:53:50] State: IDLE (entering idle state)
+[2026-08-07 04:53:52] State: BUSY (last activity 1s ago)
+[2026-08-07 04:53:54] State: IDLE (entering idle state)
+[2026-08-07 04:53:56] State: BUSY (last activity 0s ago)
+[2026-08-07 04:54:00] Health: UNAVAILABLE -> OK (heartbeat_ack phase=recovery)
+[2026-08-07 04:54:07] State: IDLE (entering idle state)
+[2026-08-07 04:54:10] State: BUSY (last activity 0s ago)
+[2026-08-07 04:54:12] State: IDLE (entering idle state)
+[2026-08-07 04:54:42] Usage monitor (claude): no local usage snapshot available
+[2026-08-07 04:54:42] usage-monitor: executed (interval=3600s)
+[2026-08-07 05:53:52] State: BUSY (last activity 1s ago)
+[2026-08-07 05:53:54] State: IDLE (entering idle state)
+[2026-08-07 05:54:43] Usage monitor (claude): no local usage snapshot available
+[2026-08-07 05:54:43] usage-monitor: executed (interval=3600s)
+[2026-08-07 06:53:52] State: BUSY (last activity 0s ago)
+[2026-08-07 06:53:55] State: IDLE (entering idle state)
+[2026-08-07 06:54:42] Usage monitor (claude): no local usage snapshot available
+[2026-08-07 06:54:42] usage-monitor: executed (interval=3600s)
+[2026-08-07 07:53:53] State: BUSY (last activity 1s ago)
+[2026-08-07 07:53:54] State: IDLE (entering idle state)
+[2026-08-07 07:54:42] Usage monitor (claude): no local usage snapshot available
+[2026-08-07 07:54:42] usage-monitor: executed (interval=3600s)
+[2026-08-07 08:53:51] State: BUSY (last activity 0s ago)
+[2026-08-07 08:53:55] State: IDLE (entering idle state)
+[2026-08-07 08:54:43] Usage monitor (claude): no local usage snapshot available
+[2026-08-07 08:54:43] usage-monitor: executed (interval=3600s)
+[2026-08-07 09:53:51] State: BUSY (last activity 0s ago)
+[2026-08-07 09:53:55] State: IDLE (entering idle state)
+[2026-08-07 09:54:43] Usage monitor (claude): no local usage snapshot available
+[2026-08-07 09:54:43] usage-monitor: executed (interval=3600s)
+[2026-08-07 10:53:52] State: BUSY (last activity 0s ago)
+[2026-08-07 10:53:54] State: IDLE (entering idle state)
+[2026-08-07 10:54:43] Usage monitor (claude): no local usage snapshot available
+[2026-08-07 10:54:43] usage-monitor: executed (interval=3600s)
+[2026-08-07 11:39:28] Health check enqueued id=196
+[2026-08-07 11:39:28] health-check: executed (interval=86400s)
+[2026-08-07 11:39:30] State: BUSY (last activity 0s ago)
+[2026-08-07 11:39:37] State: IDLE (entering idle state)
+[2026-08-07 11:39:40] State: BUSY (last activity 1s ago)
+[2026-08-07 11:39:43] State: IDLE (entering idle state)
+[2026-08-07 11:39:46] State: BUSY (last activity 1s ago)
+[2026-08-07 11:39:48] State: IDLE (entering idle state)
+[2026-08-07 11:39:53] State: BUSY (last activity 1s ago)
+[2026-08-07 11:39:56] State: IDLE (entering idle state)
+[2026-08-07 11:39:58] State: BUSY (last activity 1s ago)
+[2026-08-07 11:40:01] State: IDLE (entering idle state)
+[2026-08-07 11:40:03] State: BUSY (last activity 1s ago)
+[2026-08-07 11:40:06] State: IDLE (entering idle state)
+[2026-08-07 11:53:51] State: BUSY (last activity 0s ago)
+[2026-08-07 11:53:55] State: IDLE (entering idle state)
+[2026-08-07 11:54:43] Usage monitor (claude): no local usage snapshot available
+[2026-08-07 11:54:43] usage-monitor: executed (interval=3600s)
+[2026-08-07 12:53:51] State: BUSY (last activity 0s ago)
+[2026-08-07 12:53:55] State: IDLE (entering idle state)
+[2026-08-07 12:54:44] Usage monitor (claude): no local usage snapshot available
+[2026-08-07 12:54:44] usage-monitor: executed (interval=3600s)
+[2026-08-07 13:53:52] State: BUSY (last activity 1s ago)
+[2026-08-07 13:53:55] State: IDLE (entering idle state)
+[2026-08-07 13:54:46] Usage monitor (claude): no local usage snapshot available
+[2026-08-07 13:54:46] usage-monitor: executed (interval=3600s)
+[2026-08-07 14:53:52] State: BUSY (last activity 1s ago)
+[2026-08-07 14:53:55] State: IDLE (entering idle state)
+[2026-08-07 14:54:46] Usage monitor (claude): no local usage snapshot available
+[2026-08-07 14:54:46] usage-monitor: executed (interval=3600s)
+[2026-08-07 15:53:52] State: BUSY (last activity 1s ago)
+[2026-08-07 15:53:54] State: IDLE (entering idle state)
+[2026-08-07 15:54:46] Usage monitor (claude): no local usage snapshot available
+[2026-08-07 15:54:46] usage-monitor: executed (interval=3600s)
+[2026-08-07 16:53:51] State: BUSY (last activity 0s ago)
+[2026-08-07 16:53:55] State: IDLE (entering idle state)
+[2026-08-07 16:54:46] Usage monitor (claude): no local usage snapshot available
+[2026-08-07 16:54:46] usage-monitor: executed (interval=3600s)
+[2026-08-07 17:53:51] State: BUSY (last activity 0s ago)
+[2026-08-07 17:53:54] State: IDLE (entering idle state)
+[2026-08-07 17:54:48] Usage monitor (claude): no local usage snapshot available
+[2026-08-07 17:54:48] usage-monitor: executed (interval=3600s)
+[2026-08-07 18:53:51] State: BUSY (last activity 0s ago)
+[2026-08-07 18:53:55] State: IDLE (entering idle state)
+[2026-08-07 18:54:49] Usage monitor (claude): no local usage snapshot available
+[2026-08-07 18:54:49] usage-monitor: executed (interval=3600s)
+[2026-08-07 19:00:01] Daily memory commit: No memory changes to commit.
+[2026-08-07 19:00:01] daily-memory-commit: executed (date=2026-08-08)
+[2026-08-07 19:53:53] State: BUSY (last activity 0s ago)
+[2026-08-07 19:53:54] State: IDLE (entering idle state)
+[2026-08-07 19:54:48] Usage monitor (claude): no local usage snapshot available
+[2026-08-07 19:54:48] usage-monitor: executed (interval=3600s)
+[2026-08-07 20:53:52] State: BUSY (last activity 1s ago)
+[2026-08-07 20:53:55] State: IDLE (entering idle state)
+[2026-08-07 20:54:49] Usage monitor (claude): no local usage snapshot available
+[2026-08-07 20:54:49] usage-monitor: executed (interval=3600s)
+[2026-08-07 21:53:52] State: BUSY (last activity 1s ago)
+[2026-08-07 21:53:54] State: IDLE (entering idle state)
+[2026-08-07 21:54:48] Usage monitor (claude): no local usage snapshot available
+[2026-08-07 21:54:48] usage-monitor: executed (interval=3600s)
+[2026-08-07 22:00:00] Upgrade check: spawned background process
+[2026-08-07 22:00:00] daily-upgrade-check: executed (date=2026-08-08)
+[2026-08-07 22:00:01] Upgrade check: all components up to date
+[2026-08-07 22:53:52] State: BUSY (last activity 1s ago)
+[2026-08-07 22:53:54] State: IDLE (entering idle state)
+[2026-08-07 22:54:49] Usage monitor (claude): no local usage snapshot available
+[2026-08-07 22:54:49] usage-monitor: executed (interval=3600s)
+[2026-08-07 23:53:51] State: BUSY (last activity 0s ago)
+[2026-08-07 23:53:55] State: IDLE (entering idle state)
+[2026-08-07 23:54:48] Usage monitor (claude): no local usage snapshot available
+[2026-08-07 23:54:48] usage-monitor: executed (interval=3600s)
+[2026-08-08 00:00:00] Log truncated to 500 lines
+[2026-08-08 00:53:52] State: BUSY (last activity 0s ago)
+[2026-08-08 00:53:55] State: IDLE (entering idle state)
+[2026-08-08 00:54:48] Usage monitor (claude): no local usage snapshot available
+[2026-08-08 00:54:48] usage-monitor: executed (interval=3600s)
+[2026-08-08 01:53:52] State: BUSY (last activity 1s ago)
+[2026-08-08 01:53:54] State: IDLE (entering idle state)
+[2026-08-08 01:54:49] Usage monitor (claude): no local usage snapshot available
+[2026-08-08 01:54:49] usage-monitor: executed (interval=3600s)
+[2026-08-08 02:53:53] State: BUSY (last activity 2s ago)
+[2026-08-08 02:53:54] State: IDLE (entering idle state)
+[2026-08-08 02:54:48] Usage monitor (claude): no local usage snapshot available
+[2026-08-08 02:54:48] usage-monitor: executed (interval=3600s)
+[2026-08-08 03:53:52] State: BUSY (last activity 1s ago)
+[2026-08-08 03:53:54] State: IDLE (entering idle state)
+[2026-08-08 03:54:49] Usage monitor (claude): no local usage snapshot available
+[2026-08-08 03:54:49] usage-monitor: executed (interval=3600s)
+[2026-08-08 04:20:41] Daily upgrade: disabled (set `zylos config set daily_upgrade_enabled true` to enable)
+[2026-08-08 04:20:41] Usage monitor (claude): enabled=true
+[2026-08-08 04:20:41] Usage alert (claude): enabled=false
+[2026-08-08 04:20:41] === Activity Monitor Started (v25 - RuntimeAdapter: Claude Code | Guardian + Heartbeat v4 + ProcSampler + LiveAuth + DailyTasks + UpgradeCheck + UsageMonitor): 2026-08-08T04:20:41.047Z tz=Asia/Shanghai ===
+[2026-08-08 04:20:41] Log truncated to 500 lines
+[2026-08-08 04:20:41] State: IDLE (entering idle state)
+[2026-08-08 04:20:41] MessageRouter IPC server listening at /Users/suzhe/zylos/activity-monitor/am.sock
+[2026-08-08 04:21:46] Daily upgrade: disabled (set `zylos config set daily_upgrade_enabled true` to enable)
+[2026-08-08 04:21:46] Usage monitor (claude): enabled=true
+[2026-08-08 04:21:46] Usage alert (claude): enabled=false
+[2026-08-08 04:21:46] === Activity Monitor Started (v25 - RuntimeAdapter: Claude Code | Guardian + Heartbeat v4 + ProcSampler + LiveAuth + DailyTasks + UpgradeCheck + UsageMonitor): 2026-08-08T04:21:46.561Z tz=Asia/Shanghai ===
+[2026-08-08 04:21:46] Log truncated to 500 lines
+[2026-08-08 04:21:48] State: OFFLINE (tmux session not found)
+[2026-08-08 04:21:48] MessageRouter IPC server listening at /Users/suzhe/zylos/activity-monitor/am.sock
+[2026-08-08 04:21:52] Guardian: Session not found for 5s, attempting to start Claude Code...
+[2026-08-08 04:21:52] Guardian: Starting Claude Code...
+[2026-08-08 04:21:54] Process restarted, recovery backoff reset
+[2026-08-08 04:21:56] State: IDLE (entering idle state)
+[2026-08-08 04:21:58] State: BUSY (last activity 0s ago)
+[2026-08-08 04:22:04] State: IDLE (entering idle state)
+[2026-08-08 04:22:11] State: BUSY (last activity 1s ago)
+[2026-08-08 04:22:16] State: IDLE (entering idle state)
+[2026-08-08 04:22:17] State: BUSY (last activity 0s ago)
+[2026-08-08 04:22:22] State: IDLE (entering idle state)
+[2026-08-08 05:21:46] Usage monitor (claude): no local usage snapshot available
+[2026-08-08 05:21:46] usage-monitor: executed (interval=3600s)
+[2026-08-08 05:21:58] State: BUSY (last activity 0s ago)
+[2026-08-08 05:22:00] State: IDLE (entering idle state)
+[2026-08-08 06:21:47] Usage monitor (claude): no local usage snapshot available
+[2026-08-08 06:21:47] usage-monitor: executed (interval=3600s)
+[2026-08-08 06:21:58] State: BUSY (last activity 1s ago)
+[2026-08-08 06:22:01] State: IDLE (entering idle state)
+[2026-08-08 07:21:47] Usage monitor (claude): no local usage snapshot available
+[2026-08-08 07:21:47] usage-monitor: executed (interval=3600s)
+[2026-08-08 07:21:59] State: BUSY (last activity 2s ago)
+[2026-08-08 07:22:00] State: IDLE (entering idle state)
+[2026-08-08 08:21:47] Usage monitor (claude): no local usage snapshot available
+[2026-08-08 08:21:47] usage-monitor: executed (interval=3600s)
+[2026-08-08 08:21:58] State: BUSY (last activity 0s ago)
+[2026-08-08 08:22:00] State: IDLE (entering idle state)
+[2026-08-08 09:21:47] Usage monitor (claude): no local usage snapshot available
+[2026-08-08 09:21:47] usage-monitor: executed (interval=3600s)
+[2026-08-08 09:21:58] State: BUSY (last activity 1s ago)
+[2026-08-08 09:22:00] State: IDLE (entering idle state)
+[2026-08-08 10:21:48] Usage monitor (claude): no local usage snapshot available
+[2026-08-08 10:21:48] usage-monitor: executed (interval=3600s)
+[2026-08-08 10:21:58] State: BUSY (last activity 1s ago)
+[2026-08-08 10:22:00] State: IDLE (entering idle state)
+[2026-08-08 11:21:48] Usage monitor (claude): no local usage snapshot available
+[2026-08-08 11:21:48] usage-monitor: executed (interval=3600s)
+[2026-08-08 11:21:58] State: BUSY (last activity 1s ago)
+[2026-08-08 11:22:00] State: IDLE (entering idle state)
+[2026-08-08 11:39:29] Health check enqueued id=245
+[2026-08-08 11:39:29] health-check: executed (interval=86400s)
+[2026-08-08 11:39:32] State: BUSY (last activity 1s ago)
+[2026-08-08 11:39:36] State: IDLE (entering idle state)
+[2026-08-08 11:39:37] State: BUSY (last activity 1s ago)
+[2026-08-08 11:39:39] State: IDLE (entering idle state)
+[2026-08-08 11:39:43] State: BUSY (last activity 1s ago)
+[2026-08-08 11:39:45] State: IDLE (entering idle state)
+[2026-08-08 11:39:48] State: BUSY (last activity 0s ago)
+[2026-08-08 11:39:51] State: IDLE (entering idle state)
+[2026-08-08 11:39:52] State: BUSY (last activity 1s ago)
+[2026-08-08 11:39:54] State: IDLE (entering idle state)
+[2026-08-08 12:21:48] Usage monitor (claude): no local usage snapshot available
+[2026-08-08 12:21:48] usage-monitor: executed (interval=3600s)
+[2026-08-08 12:21:59] State: BUSY (last activity 1s ago)
+[2026-08-08 12:22:00] State: IDLE (entering idle state)
+[2026-08-08 13:21:49] Usage monitor (claude): no local usage snapshot available
+[2026-08-08 13:21:49] usage-monitor: executed (interval=3600s)
+[2026-08-08 13:21:58] State: BUSY (last activity 1s ago)
+[2026-08-08 13:22:07] State: IDLE (entering idle state)
+[2026-08-08 14:21:48] Usage monitor (claude): no local usage snapshot available
+[2026-08-08 14:21:48] usage-monitor: executed (interval=3600s)
+[2026-08-08 14:21:58] State: BUSY (last activity 1s ago)
+[2026-08-08 14:22:00] State: IDLE (entering idle state)
+[2026-08-08 15:21:48] Usage monitor (claude): no local usage snapshot available
+[2026-08-08 15:21:48] usage-monitor: executed (interval=3600s)
+[2026-08-08 15:21:58] State: BUSY (last activity 1s ago)
+[2026-08-08 15:22:01] State: IDLE (entering idle state)
+[2026-08-08 16:21:48] Usage monitor (claude): no local usage snapshot available
+[2026-08-08 16:21:48] usage-monitor: executed (interval=3600s)
+[2026-08-08 16:21:59] State: BUSY (last activity 1s ago)
+[2026-08-08 16:22:00] State: IDLE (entering idle state)
+[2026-08-08 16:22:01] State: BUSY (last activity 1s ago)
+[2026-08-08 16:22:08] State: IDLE (entering idle state)
+[2026-08-08 17:21:49] Usage monitor (claude): no local usage snapshot available
+[2026-08-08 17:21:49] usage-monitor: executed (interval=3600s)
+[2026-08-08 17:21:58] State: BUSY (last activity 1s ago)
+[2026-08-08 17:22:05] State: IDLE (entering idle state)
+[2026-08-08 18:21:49] Usage monitor (claude): no local usage snapshot available
+[2026-08-08 18:21:49] usage-monitor: executed (interval=3600s)
+[2026-08-08 18:21:58] State: BUSY (last activity 1s ago)
+[2026-08-08 18:22:01] State: IDLE (entering idle state)
+[2026-08-08 18:22:02] State: BUSY (last activity 1s ago)
+[2026-08-08 18:22:07] State: IDLE (entering idle state)
+[2026-08-08 19:00:01] Daily memory commit: No memory changes to commit.
+[2026-08-08 19:00:01] daily-memory-commit: executed (date=2026-08-09)
+[2026-08-08 19:21:49] Usage monitor (claude): no local usage snapshot available
+[2026-08-08 19:21:49] usage-monitor: executed (interval=3600s)
+[2026-08-08 19:21:58] State: BUSY (last activity 1s ago)
+[2026-08-08 19:22:01] State: IDLE (entering idle state)
+[2026-08-08 19:22:03] State: BUSY (last activity 1s ago)
+[2026-08-08 19:22:09] State: IDLE (entering idle state)
+[2026-08-08 20:21:49] Usage monitor (claude): no local usage snapshot available
+[2026-08-08 20:21:49] usage-monitor: executed (interval=3600s)
+[2026-08-08 20:21:58] State: BUSY (last activity 1s ago)
+[2026-08-08 20:22:01] State: IDLE (entering idle state)
+[2026-08-08 20:22:02] State: BUSY (last activity 1s ago)
+[2026-08-08 20:22:06] State: IDLE (entering idle state)
+[2026-08-08 21:21:49] Usage monitor (claude): no local usage snapshot available
+[2026-08-08 21:21:49] usage-monitor: executed (interval=3600s)
+[2026-08-08 21:21:58] State: BUSY (last activity 0s ago)
+[2026-08-08 21:22:00] State: IDLE (entering idle state)
+[2026-08-08 21:22:05] State: BUSY (last activity 1s ago)
+[2026-08-08 21:22:09] State: IDLE (entering idle state)
+[2026-08-08 22:00:00] Upgrade check: spawned background process
+[2026-08-08 22:00:00] daily-upgrade-check: executed (date=2026-08-09)
+[2026-08-08 22:00:01] Upgrade check: all components up to date
+[2026-08-08 22:21:49] Usage monitor (claude): no local usage snapshot available
+[2026-08-08 22:21:49] usage-monitor: executed (interval=3600s)
+[2026-08-08 22:21:58] State: BUSY (last activity 1s ago)
+[2026-08-08 22:22:00] State: IDLE (entering idle state)
+[2026-08-08 22:22:05] State: BUSY (last activity 1s ago)
+[2026-08-08 22:22:09] State: IDLE (entering idle state)
+[2026-08-08 23:21:50] Usage monitor (claude): no local usage snapshot available
+[2026-08-08 23:21:50] usage-monitor: executed (interval=3600s)
+[2026-08-08 23:21:58] State: BUSY (last activity 1s ago)
+[2026-08-08 23:22:00] State: IDLE (entering idle state)
+[2026-08-09 00:00:00] Log truncated to 500 lines
+[2026-08-09 00:21:51] Usage monitor (claude): no local usage snapshot available
+[2026-08-09 00:21:51] usage-monitor: executed (interval=3600s)
+[2026-08-09 00:21:59] State: BUSY (last activity 1s ago)
+[2026-08-09 00:22:00] State: IDLE (entering idle state)
+[2026-08-09 01:21:51] Usage monitor (claude): no local usage snapshot available
+[2026-08-09 01:21:51] usage-monitor: executed (interval=3600s)
+[2026-08-09 01:21:58] State: BUSY (last activity 1s ago)
+[2026-08-09 01:22:00] State: IDLE (entering idle state)
+[2026-08-09 02:21:51] Usage monitor (claude): no local usage snapshot available
+[2026-08-09 02:21:51] usage-monitor: executed (interval=3600s)
+[2026-08-09 02:21:58] State: BUSY (last activity 1s ago)
+[2026-08-09 02:22:00] State: IDLE (entering idle state)
+[2026-08-09 03:21:51] Usage monitor (claude): no local usage snapshot available
+[2026-08-09 03:21:51] usage-monitor: executed (interval=3600s)
+[2026-08-09 03:21:58] State: BUSY (last activity 1s ago)
+[2026-08-09 03:22:00] State: IDLE (entering idle state)
+[2026-08-09 04:21:51] Usage monitor (claude): no local usage snapshot available
+[2026-08-09 04:21:51] usage-monitor: executed (interval=3600s)
+[2026-08-09 04:21:58] State: BUSY (last activity 1s ago)
+[2026-08-09 04:22:00] State: IDLE (entering idle state)
+[2026-08-09 05:21:51] Usage monitor (claude): no local usage snapshot available
+[2026-08-09 05:21:51] usage-monitor: executed (interval=3600s)
+[2026-08-09 05:21:58] State: BUSY (last activity 0s ago)
+[2026-08-09 05:22:00] State: IDLE (entering idle state)
+[2026-08-09 06:21:51] Usage monitor (claude): no local usage snapshot available
+[2026-08-09 06:21:51] usage-monitor: executed (interval=3600s)
+[2026-08-09 06:21:58] State: BUSY (last activity 1s ago)
+[2026-08-09 06:22:01] State: IDLE (entering idle state)
+[2026-08-09 07:21:52] Usage monitor (claude): no local usage snapshot available
+[2026-08-09 07:21:52] usage-monitor: executed (interval=3600s)
+[2026-08-09 07:21:58] State: BUSY (last activity 0s ago)
+[2026-08-09 07:22:00] State: IDLE (entering idle state)
+[2026-08-09 08:21:52] Usage monitor (claude): no local usage snapshot available
+[2026-08-09 08:21:52] usage-monitor: executed (interval=3600s)
+[2026-08-09 08:21:58] State: BUSY (last activity 1s ago)
+[2026-08-09 08:22:00] State: IDLE (entering idle state)
+[2026-08-09 09:21:53] Usage monitor (claude): no local usage snapshot available
+[2026-08-09 09:21:53] usage-monitor: executed (interval=3600s)
+[2026-08-09 09:21:59] State: BUSY (last activity 2s ago)
+[2026-08-09 09:22:00] State: IDLE (entering idle state)
+[2026-08-09 10:21:53] Usage monitor (claude): no local usage snapshot available
+[2026-08-09 10:21:53] usage-monitor: executed (interval=3600s)
+[2026-08-09 10:21:58] State: BUSY (last activity 0s ago)
+[2026-08-09 10:22:00] State: IDLE (entering idle state)
+[2026-08-09 11:21:53] Usage monitor (claude): no local usage snapshot available
+[2026-08-09 11:21:53] usage-monitor: executed (interval=3600s)
+[2026-08-09 11:21:58] State: BUSY (last activity 1s ago)
+[2026-08-09 11:22:00] State: IDLE (entering idle state)
+[2026-08-09 11:39:30] Health check enqueued id=294
+[2026-08-09 11:39:30] health-check: executed (interval=86400s)
+[2026-08-09 11:39:32] State: BUSY (last activity 0s ago)
+[2026-08-09 11:39:39] State: IDLE (entering idle state)
+[2026-08-09 11:39:40] State: BUSY (last activity 1s ago)
+[2026-08-09 11:39:43] State: IDLE (entering idle state)
+[2026-08-09 12:21:54] Usage monitor (claude): no local usage snapshot available
+[2026-08-09 12:21:54] usage-monitor: executed (interval=3600s)
+[2026-08-09 12:21:57] State: BUSY (last activity 0s ago)
+[2026-08-09 12:22:00] State: IDLE (entering idle state)
+[2026-08-09 13:23:02] Usage monitor (claude): no local usage snapshot available
+[2026-08-09 13:23:02] usage-monitor: executed (interval=3600s)
+[2026-08-09 13:23:03] State: BUSY (last activity 2s ago)
+[2026-08-09 13:23:04] State: IDLE (entering idle state)
+[2026-08-09 13:23:05] State: BUSY (last activity 1s ago)
+[2026-08-09 13:23:10] State: IDLE (entering idle state)
+[2026-08-09 14:23:01] State: BUSY (last activity 0s ago)
+[2026-08-09 14:23:05] State: IDLE (entering idle state)
+[2026-08-09 14:23:09] State: BUSY (last activity 0s ago)
+[2026-08-09 14:23:15] State: IDLE (entering idle state)
+[2026-08-09 14:23:45] Usage monitor (claude): no local usage snapshot available
+[2026-08-09 14:23:45] usage-monitor: executed (interval=3600s)
+[2026-08-09 15:23:02] State: BUSY (last activity 1s ago)
+[2026-08-09 15:23:04] State: IDLE (entering idle state)
+[2026-08-09 15:23:46] Usage monitor (claude): no local usage snapshot available
+[2026-08-09 15:23:46] usage-monitor: executed (interval=3600s)
+[2026-08-09 15:56:42] State: BUSY (last activity 1s ago)
+[2026-08-09 15:56:47] State: IDLE (entering idle state)
+[2026-08-09 16:23:01] State: BUSY (last activity 0s ago)
+[2026-08-09 16:23:05] State: IDLE (entering idle state)
+[2026-08-09 16:23:46] Usage monitor (claude): no local usage snapshot available
+[2026-08-09 16:23:46] usage-monitor: executed (interval=3600s)
+[2026-08-09 17:23:02] State: BUSY (last activity 1s ago)
+[2026-08-09 17:23:04] State: IDLE (entering idle state)
+[2026-08-09 17:23:47] Usage monitor (claude): no local usage snapshot available
+[2026-08-09 17:23:47] usage-monitor: executed (interval=3600s)
+[2026-08-09 18:24:20] State: STOPPED (Claude Code not running in tmux session)
+[2026-08-09 18:24:21] State: BUSY (last activity 1s ago)
+[2026-08-09 18:24:23] State: IDLE (entering idle state)
+[2026-08-09 18:24:54] Usage monitor (claude): no local usage snapshot available
+[2026-08-09 18:24:54] usage-monitor: executed (interval=3600s)
+[2026-08-09 18:30:23] State: OFFLINE (tmux session not found)
+[2026-08-09 18:30:25] State: IDLE (entering idle state)
+[2026-08-09 19:00:01] Daily memory commit: No memory changes to commit.
+[2026-08-09 19:00:01] daily-memory-commit: executed (date=2026-08-10)
+[2026-08-09 19:24:20] State: BUSY (last activity 0s ago)
+[2026-08-09 19:24:23] State: IDLE (entering idle state)
+[2026-08-09 19:24:53] Usage monitor (claude): no local usage snapshot available
+[2026-08-09 19:24:53] usage-monitor: executed (interval=3600s)
+[2026-08-09 20:24:21] State: BUSY (last activity 1s ago)
+[2026-08-09 20:24:23] State: IDLE (entering idle state)
+[2026-08-09 20:24:53] Usage monitor (claude): no local usage snapshot available
+[2026-08-09 20:24:53] usage-monitor: executed (interval=3600s)
+[2026-08-09 21:24:21] State: BUSY (last activity 0s ago)
+[2026-08-09 21:24:23] State: IDLE (entering idle state)
+[2026-08-09 21:24:53] Usage monitor (claude): no local usage snapshot available
+[2026-08-09 21:24:53] usage-monitor: executed (interval=3600s)
+[2026-08-09 22:06:44] Upgrade check: spawned background process
+[2026-08-09 22:06:44] daily-upgrade-check: executed (date=2026-08-10)
+[2026-08-09 22:06:46] Upgrade check: all components up to date
+[2026-08-09 22:39:09] State: BUSY (last activity 0s ago)
+[2026-08-09 22:39:11] State: IDLE (entering idle state)
+[2026-08-09 22:39:42] Usage monitor (claude): no local usage snapshot available
+[2026-08-09 22:39:42] usage-monitor: executed (interval=3600s)
+[2026-08-09 23:39:09] State: BUSY (last activity 1s ago)
+[2026-08-09 23:39:11] State: IDLE (entering idle state)
+[2026-08-09 23:39:42] Usage monitor (claude): no local usage snapshot available
+[2026-08-09 23:39:42] usage-monitor: executed (interval=3600s)
+[2026-08-10 00:12:39] Log truncated to 500 lines
+[2026-08-10 00:39:08] State: BUSY (last activity 0s ago)
+[2026-08-10 00:39:11] State: IDLE (entering idle state)
+[2026-08-10 00:39:41] Usage monitor (claude): no local usage snapshot available
+[2026-08-10 00:39:41] usage-monitor: executed (interval=3600s)
+[2026-08-10 01:40:08] State: BUSY (last activity 1s ago)
+[2026-08-10 01:40:15] State: IDLE (entering idle state)
+[2026-08-10 01:40:45] Usage monitor (claude): no local usage snapshot available
+[2026-08-10 01:40:45] usage-monitor: executed (interval=3600s)
+[2026-08-10 02:40:08] State: BUSY (last activity 1s ago)
+[2026-08-10 02:40:10] State: IDLE (entering idle state)
+[2026-08-10 02:40:11] State: BUSY (last activity 1s ago)
+[2026-08-10 02:40:17] State: IDLE (entering idle state)
+[2026-08-10 02:40:47] Usage monitor (claude): no local usage snapshot available
+[2026-08-10 02:40:47] usage-monitor: executed (interval=3600s)
+[2026-08-10 03:13:47] State: STOPPED (Claude Code not running in tmux session)
+[2026-08-10 03:13:49] State: IDLE (entering idle state)
+[2026-08-10 03:13:52] State: BUSY (last activity 1s ago)
+[2026-08-10 03:13:57] State: IDLE (entering idle state)
+[2026-08-10 03:24:55] State: STOPPED (Claude Code not running in tmux session)
+[2026-08-10 03:24:57] State: IDLE (entering idle state)
+[2026-08-10 03:41:09] State: BUSY (last activity 1s ago)
+[2026-08-10 03:41:10] State: IDLE (entering idle state)
+[2026-08-10 03:41:40] Usage monitor (claude): no local usage snapshot available
+[2026-08-10 03:41:40] usage-monitor: executed (interval=3600s)
+[2026-08-10 04:41:08] State: BUSY (last activity 1s ago)
+[2026-08-10 04:41:10] State: IDLE (entering idle state)
+[2026-08-10 04:41:40] Usage monitor (claude): no local usage snapshot available
+[2026-08-10 04:41:40] usage-monitor: executed (interval=3600s)
+[2026-08-10 05:41:08] State: BUSY (last activity 0s ago)
+[2026-08-10 05:41:10] State: IDLE (entering idle state)
+[2026-08-10 05:41:40] Usage monitor (claude): no local usage snapshot available
+[2026-08-10 05:41:40] usage-monitor: executed (interval=3600s)
+[2026-08-10 06:41:08] State: BUSY (last activity 1s ago)
+[2026-08-10 06:41:11] State: IDLE (entering idle state)
+[2026-08-10 06:41:41] Usage monitor (claude): no local usage snapshot available
+[2026-08-10 06:41:41] usage-monitor: executed (interval=3600s)
+[2026-08-10 07:41:08] State: BUSY (last activity 0s ago)
+[2026-08-10 07:41:10] State: IDLE (entering idle state)
+[2026-08-10 07:41:42] Usage monitor (claude): no local usage snapshot available
+[2026-08-10 07:41:42] usage-monitor: executed (interval=3600s)
+[2026-08-10 08:41:08] State: BUSY (last activity 1s ago)
+[2026-08-10 08:41:11] State: IDLE (entering idle state)
+[2026-08-10 08:41:41] Usage monitor (claude): no local usage snapshot available
+[2026-08-10 08:41:41] usage-monitor: executed (interval=3600s)
+[2026-08-10 09:41:09] State: BUSY (last activity 2s ago)
+[2026-08-10 09:41:10] State: IDLE (entering idle state)
+[2026-08-10 09:41:42] Usage monitor (claude): no local usage snapshot available
+[2026-08-10 09:41:42] usage-monitor: executed (interval=3600s)
+[2026-08-10 10:41:08] State: BUSY (last activity 1s ago)
+[2026-08-10 10:41:10] State: IDLE (entering idle state)
+[2026-08-10 10:41:42] Usage monitor (claude): no local usage snapshot available
+[2026-08-10 10:41:42] usage-monitor: executed (interval=3600s)
+[2026-08-10 11:39:31] Health check enqueued id=341
+[2026-08-10 11:39:31] health-check: executed (interval=86400s)
+[2026-08-10 11:39:33] State: BUSY (last activity 1s ago)
+[2026-08-10 11:39:43] State: IDLE (entering idle state)
+[2026-08-10 11:41:08] State: BUSY (last activity 1s ago)
+[2026-08-10 11:41:10] State: IDLE (entering idle state)
+[2026-08-10 11:41:42] Usage monitor (claude): no local usage snapshot available
+[2026-08-10 11:41:42] usage-monitor: executed (interval=3600s)
+[2026-08-10 12:41:09] State: BUSY (last activity 1s ago)
+[2026-08-10 12:41:10] State: IDLE (entering idle state)
+[2026-08-10 12:41:42] Usage monitor (claude): no local usage snapshot available
+[2026-08-10 12:41:42] usage-monitor: executed (interval=3600s)
+[2026-08-10 13:41:08] State: BUSY (last activity 1s ago)
+[2026-08-10 13:41:10] State: IDLE (entering idle state)
+[2026-08-10 13:41:42] Usage monitor (claude): no local usage snapshot available
+[2026-08-10 13:41:42] usage-monitor: executed (interval=3600s)
+[2026-08-10 14:41:08] State: BUSY (last activity 1s ago)
+[2026-08-10 14:41:10] State: IDLE (entering idle state)
+[2026-08-10 14:41:42] Usage monitor (claude): no local usage snapshot available
+[2026-08-10 14:41:42] usage-monitor: executed (interval=3600s)
+[2026-08-10 15:41:08] State: BUSY (last activity 1s ago)
+[2026-08-10 15:41:10] State: IDLE (entering idle state)
+[2026-08-10 15:41:43] Usage monitor (claude): no local usage snapshot available
+[2026-08-10 15:41:43] usage-monitor: executed (interval=3600s)
+[2026-08-10 16:41:09] State: BUSY (last activity 1s ago)
+[2026-08-10 16:41:10] State: IDLE (entering idle state)
+[2026-08-10 16:41:43] Usage monitor (claude): no local usage snapshot available
+[2026-08-10 16:41:43] usage-monitor: executed (interval=3600s)
+[2026-08-10 17:41:08] State: BUSY (last activity 1s ago)
+[2026-08-10 17:41:10] State: IDLE (entering idle state)
+[2026-08-10 17:41:44] Usage monitor (claude): no local usage snapshot available
+[2026-08-10 17:41:44] usage-monitor: executed (interval=3600s)
+[2026-08-10 18:41:08] State: BUSY (last activity 1s ago)
+[2026-08-10 18:41:10] State: IDLE (entering idle state)
+[2026-08-10 18:41:44] Usage monitor (claude): no local usage snapshot available
+[2026-08-10 18:41:44] usage-monitor: executed (interval=3600s)
+[2026-08-10 19:00:01] Daily memory commit: No memory changes to commit.
+[2026-08-10 19:00:01] daily-memory-commit: executed (date=2026-08-11)
+[2026-08-10 19:41:08] State: BUSY (last activity 1s ago)
+[2026-08-10 19:41:11] State: IDLE (entering idle state)
+[2026-08-10 19:41:44] Usage monitor (claude): no local usage snapshot available
+[2026-08-10 19:41:44] usage-monitor: executed (interval=3600s)
+[2026-08-10 20:41:08] State: BUSY (last activity 0s ago)
+[2026-08-10 20:41:11] State: IDLE (entering idle state)
+[2026-08-10 20:41:44] Usage monitor (claude): no local usage snapshot available
+[2026-08-10 20:41:44] usage-monitor: executed (interval=3600s)
+[2026-08-10 21:41:08] State: BUSY (last activity 0s ago)
+[2026-08-10 21:41:11] State: IDLE (entering idle state)
+[2026-08-10 21:41:44] Usage monitor (claude): no local usage snapshot available
+[2026-08-10 21:41:44] usage-monitor: executed (interval=3600s)
+[2026-08-10 22:00:00] Upgrade check: spawned background process
+[2026-08-10 22:00:00] daily-upgrade-check: executed (date=2026-08-11)
+[2026-08-10 22:00:01] Upgrade check: all components up to date
+[2026-08-10 22:41:08] State: BUSY (last activity 1s ago)
+[2026-08-10 22:41:11] State: IDLE (entering idle state)
+[2026-08-10 22:41:45] Usage monitor (claude): no local usage snapshot available
+[2026-08-10 22:41:45] usage-monitor: executed (interval=3600s)
+[2026-08-10 23:41:08] State: BUSY (last activity 1s ago)
+[2026-08-10 23:41:11] State: IDLE (entering idle state)
+[2026-08-10 23:41:44] Usage monitor (claude): no local usage snapshot available
+[2026-08-10 23:41:44] usage-monitor: executed (interval=3600s)
+[2026-08-11 00:00:00] Log truncated to 500 lines
+[2026-08-11 00:41:08] State: BUSY (last activity 0s ago)
+[2026-08-11 00:41:10] State: IDLE (entering idle state)
+[2026-08-11 00:41:45] Usage monitor (claude): no local usage snapshot available
+[2026-08-11 00:41:45] usage-monitor: executed (interval=3600s)
+[2026-08-11 01:41:09] State: BUSY (last activity 1s ago)
+[2026-08-11 01:41:10] State: IDLE (entering idle state)
+[2026-08-11 01:41:46] Usage monitor (claude): no local usage snapshot available
+[2026-08-11 01:41:46] usage-monitor: executed (interval=3600s)

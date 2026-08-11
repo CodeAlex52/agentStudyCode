@@ -1,0 +1,17 @@
+{
+  "files": {
+    "SKILL.md": "91b704d134f37ce760e5d275f685fdb6909dfdc8ec55805fe6d7641d57dffdab",
+    "package-lock.json": "6655ee78c34b2b82eb5be1c2c8c82646c6bdcb829d0fd34c6dc2dd12a0d50d16",
+    "package.json": "a2316b7335a99089320428fc7540e32cfc2e2f1f1657bbfae1234d266319ff67",
+    "public/app.js": "f900789f2b5c98baa0b97abb5092eabce26e6e0adfd877b1babe6cc1722194c3",
+    "public/index.html": "3e3f8a7323f53a2d70ccf181eb7a539729e2fa810b432878a942e2f57f07397f",
+    "public/logo.png": "61a66d9eb279ed56c6324ee33b0965286939764d9f61ea11988764386cae533e",
+    "public/markdown-it.min.js": "b4c12c3d2258bbeb272ff688fea9cbf991925288d19c03ce5cacb486dc0112e4",
+    "public/styles.css": "5bdc9e75048364b496f7c6c507ffccbf6cc271fe7c34a3fede04bab26f23b5ac",
+    "scripts/attachment-utils.js": "22ba4cddbb69b8a9cf221e55da5c053fc055b0fe9edfff63b788895e56df6bb8",
+    "scripts/db.js": "702ecd4a6ffed1489db07c3846857e97893b083cac17d8ed7011662f43499592",
+    "scripts/send.js": "50c3d652c2a9740c35618744d904a7146b691ce46a06559c0945d68fbe0489a9",
+    "scripts/server.js": "0da90ce0267e6ddd40b86cf2613c01bf50b54e1b74a41dbcbda772668caad089"
+  },
+  "generated_at": "2026-08-03T11:35:59.061Z"
+}

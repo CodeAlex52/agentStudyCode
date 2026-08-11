@@ -1,0 +1,10 @@
+{
+  "files": {
+    "SKILL.md": "fc38c102b5032a69ca75b71041e94596f4182ca99f923b4535f74945d8c7c928",
+    "references/install.md": "363b4b9e36f59192469b153649c330edbf0a4f11ade8514e13bdab8f1c635d5f",
+    "references/runtime-switch.md": "47b4c345ff806614a1f69216ea5b1769b20e06bd10fa788d2a3d19cca574a1f1",
+    "references/uninstall.md": "ecac0fbc0c7503a5a0639b955f0b75bc4d8724a6b1479558da56f51068619d23",
+    "references/upgrade.md": "a993178fdc998099c5342f79296183bcb1d65f72a5e082c9d19942b19d182d97"
+  },
+  "generated_at": "2026-08-03T11:35:59.039Z"
+}

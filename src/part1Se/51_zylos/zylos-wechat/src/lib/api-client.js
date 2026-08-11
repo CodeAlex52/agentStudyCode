@@ -325,8 +325,10 @@ export class WeChatApiClient {
    * @param {Buffer} encryptedData
    * @returns {Promise<string>}
    */
-  async cdnUpload(uploadParam, filekey, encryptedData) {
-    const url = `${this.#cdnBaseUrl}/upload?encrypted_query_param=${encodeURIComponent(uploadParam)}&filekey=${encodeURIComponent(filekey)}`;
+  async cdnUpload(uploadParam, filekey, encryptedData, fullUrl) {
+    // getUploadUrl returns a complete upload URL (upload_full_url); fall back to
+    // constructing one from upload_param when fullUrl is not provided.
+    const url = fullUrl || `${this.#cdnBaseUrl}/upload?encrypted_query_param=${encodeURIComponent(uploadParam)}&filekey=${encodeURIComponent(filekey)}`;
     const abort = createAbortContext(TIMEOUT_REGULAR);
 
     try {
